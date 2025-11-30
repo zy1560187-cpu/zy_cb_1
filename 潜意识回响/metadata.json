@@ -1,0 +1,7 @@
+{
+  "name": "潜意识回响",
+  "description": "一款强大的自我肯定工具，生成个性化语音循环，用于早晚潜意识重塑。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
